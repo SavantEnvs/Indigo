@@ -1,0 +1,9 @@
+project: savantenvs/Indigo
+target: fuzz_match
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_match/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_match
+    libfuzzer: true
+    timeout: 30
